@@ -1,0 +1,40 @@
+{
+  "servers": [
+    {
+      "name": "Gaming Server",
+      "description": "سيرفر للألعاب والترفيه",
+      "inviteLink": "https://discord.gg/gaming123",
+      "category": "Gaming"
+    },
+    {
+      "name": "Programming Hub",
+      "description": "سيرفر لمحبي البرمجة والتطوير",
+      "inviteLink": "https://discord.gg/programming456",
+      "category": "Programming"
+    },
+    {
+      "name": "Arabic Community",
+      "description": "مجتمع عربي للتواصل والنقاش",
+      "inviteLink": "https://discord.gg/arabic789",
+      "category": "Community"
+    },
+    {
+      "name": "Design Studio",
+      "description": "سيرفر متخصص في التصميم والفن",
+      "inviteLink": "https://discord.gg/design101",
+      "category": "Design"
+    },
+    {
+      "name": "Music Lovers",
+      "description": "سيرفر لعشاق الموسيقى والأغاني",
+      "inviteLink": "https://discord.gg/music202",
+      "category": "Music"
+    },
+    {
+      "name": "Business Network",
+      "description": "شبكة تجارية للمشاريع والأعمال",
+      "inviteLink": "https://discord.gg/business303",
+      "category": "Business"
+    }
+  ]
+}
